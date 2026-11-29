@@ -141,12 +141,3 @@ Modeled queries from relational databases to surface key metrics and KPIs throug
 | B.Eng. in Computer Systems Engineering — Management specialization | TecNM, Celaya | 2022 – 2026 |
 | Technical degree in Machine Tools | CETIS No. 115 Mexicano-Japonés | 2018 – 2021 |
 
----
-
-## GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=oswa900&show_icons=true&theme=default&hide_border=true&count_private=true&title_color=333333&text_color=555555&icon_color=333333" />
-  &nbsp;
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oswa900&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=333333&text_color=555555" />
-</div>
