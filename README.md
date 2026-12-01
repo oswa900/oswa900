@@ -22,7 +22,7 @@ Software engineering student graduating in 2026 from **Ingeniería en Sistemas C
 
 I build full-stack web applications, design relational databases, and turn operational data into clear decisions. Comfortable moving between technical execution and **product ownership**—leading teams with Scrum, managing backlogs, and driving delivery across sprints.
 
-Active member and director at the **TecNM Programming Club** since 2023, organizing technical workshops, mentoring new members, and leading development for institutional events.
+Active member and coordinator at the **TecNM Programming Club "ONLInces** since 2023, organizing technical workshops, mentoring new members, and leading development for institutional events.
 
 ---
 
