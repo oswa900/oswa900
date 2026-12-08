@@ -104,6 +104,12 @@ Data pipeline on the **real, anonymized production data that Bosch published on 
 - **[Liga MX Predictor](https://github.com/oswa900/liga-mx-predictor)**: 5,480 matches cross-checked across sources, 8 models plus an ensemble, and a chronological test that reports honestly when the market beats the model. `Java` `Machine learning`
 - **[Víspera](https://github.com/oswa900/premier-league-predictor)**: Premier League forecasts locked the day before each match, evaluated once on a pre-registered protocol. `Python`
 
+### Public data &amp; tools
+
+- **[Alerta de Agua MX](https://github.com/oswa900/alerta-agua-mx)** ([live](https://oswa900.github.io/alerta-agua-mx/)): drought monitor for Mexico's 2,478 municipalities since 2003, with 1- and 3-month forecasts, updated daily from SMN-CONAGUA and INEGI open data. `Python` `GitHub Actions`
+- **[Gas price monitor](https://github.com/oswa900/monitor-precios-gasolina-mx)** ([live](https://oswa900.github.io/monitor-precios-gasolina-mx/)): daily prices at ~14,000 stations from CRE open data, flagging who sells above the agreed price. `Python` `GitHub Actions`
+- **[QR permanente](https://github.com/oswa900/qr-permanente)** ([live](https://oswa900.github.io/qr-permanente/)): QR codes that never expire, with a dependency-free encoder that matches the reference implementation module by module. `JavaScript`
+
 ### Product &amp; team projects
 
 - **[MoneyMind](https://github.com/oswa900/MoneyMind)** ([demo](https://money-mind-repo.vercel.app)): personal finance app that classifies expenses with AI. **Product Owner &amp; Developer** for a 4-person team over 3 Scrum sprints; tests documented for 8 user stories. `React` `Node.js` `MySQL` `Jira`
