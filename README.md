@@ -6,6 +6,10 @@
   </p>
   <p>Celaya, Guanajuato, México</p>
   <br />
+  <a href="https://oswa900.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-oswa900.github.io-0071E3?style=for-the-badge" alt="Portfolio" />
+  </a>
+  &nbsp;
   <a href="mailto:joswaldomuniz@gmail.com">
     <img src="https://img.shields.io/badge/joswaldomuniz%40gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
