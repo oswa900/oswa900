@@ -50,6 +50,18 @@ Data pipeline on the **real, anonymized production data that Bosch published on 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/oswa900/estudio-msa-gage-rr">MSA / Gage R&amp;R Study</a> &nbsp;·&nbsp; <a href="https://oswa900.github.io/estudio-msa-gage-rr/">live</a></h4>
+      <p>Checks whether a gauge can be trusted before calculating Cpk: ANOVA and X̄-R methods, %GRR, ndc, bias and linearity per AIAG MSA 4th ed. Reproduces the AIAG manual examples and matches a formula-only Excel workbook in 91 of 91 values.</p>
+      <p><code>Python</code> <code>SciPy</code> <code>Excel</code> <code>JavaScript</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/oswa900/supplier-quality-scorecard">Supplier Quality Scorecard</a> &nbsp;·&nbsp; <a href="https://oswa900.github.io/supplier-quality-scorecard/">live</a></h4>
+      <p>Incoming inspection KPIs by supplier: PPM, on-time delivery, lot acceptance, open SCARs and an A/B/C grade, with a defect Pareto. KPIs match in SQL and pandas.</p>
+      <p><code>Python</code> <code>SQLite</code> <code>FastAPI</code> <code>Streamlit</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/oswa900/quality-reporting-automation">Quality Reporting Automation</a></h4>
       <p>Consolidates and validates weekly Excel inspection files. Tested with 60 files and 4,335 records: all 123 planted errors detected, and reject rate and PPM match in pandas, SQL and Excel.</p>
       <p><code>Python</code> <code>pandas</code> <code>PostgreSQL</code> <code>Excel</code></p>
